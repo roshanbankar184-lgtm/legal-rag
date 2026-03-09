@@ -1,0 +1,11 @@
+from .rag_pipeline import LegalRAG, RAGResponse, DocumentChunk, RetrievedContext
+```
+
+---
+
+## 2. Paste it into Notepad
+Press **Ctrl + V**
+
+It should look like this:
+```
+from .rag_pipeline import LegalRAG, RAGResponse, DocumentChunk, RetrievedContext
